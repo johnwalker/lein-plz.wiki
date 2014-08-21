@@ -3,7 +3,7 @@ This is a collection of groups for getting started.
 ### server
 <pre>
 {org.clojure/core.cache      #{"core.cache" "cache"}
- org.clojure/data.json       #{"data.json" "json"}
+ org.clojure/data.json       #{"data.json"}
 
  compojure                   #{"compojure"}
  hiccup                      #{"hiccup"}
@@ -11,18 +11,18 @@ This is a collection of groups for getting started.
 </pre>
 ### postgres
 <pre>
-{org.clojure/java.jdbc       #{"java.jdbc" "jdbc"}
+{org.clojure/java.jdbc       #{"java.jdbc"}
  postgresql/postgresql       #{"postgresql" "postgres"}}
 </pre>
 ### om
 <pre>
 {om                         #{"om"}
- org.clojure/core.async     #{"a" "async" "core.async"}}
+ org.clojure/core.async     #{"core.async" "async"}}
 </pre>
 ### misc
 <pre>
-{com.stuartsierra/component #{"c" "component"}
- org.clojure/core.async     #{"a" "async" "core.async"}
- org.clojure/core.logic     #{"l"}
- org.clojure/core.match     #{"m" "match"}}
+{com.stuartsierra/component #{"component"}
+ org.clojure/core.async     #{"core.async" "async"}
+ org.clojure/core.logic     #{"core.logic" "logic"}
+ org.clojure/core.match     #{"core.match" "match"}}
 </pre>
