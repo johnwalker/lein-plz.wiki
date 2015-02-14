@@ -16,7 +16,7 @@ This is a collection of groups for getting started.
 </pre>
 ### om
 <pre>
-{om                         #{"om"}
+{org.omcljs/om              #{"om"}
  org.clojure/core.async     #{"core.async" "async"}}
 </pre>
 ### misc
